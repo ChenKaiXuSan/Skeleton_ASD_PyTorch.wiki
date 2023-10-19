@@ -8,3 +8,10 @@ So, we need test some different method to do this.
 3. Detectron2
 4. torchvision API
 5. MMAction
+
+## Change Dataloader API
+📓 path: project/dataloader/data_loader.py
+
+If to define gait cycle, we need laod whole video in one file.
+But now, the method is that, automaic split whole video into 1 splitted video, and then return the [frames, label].
+So I think need to change the dataloader to load the whole video.
