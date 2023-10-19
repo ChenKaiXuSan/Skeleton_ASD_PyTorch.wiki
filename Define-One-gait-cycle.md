@@ -16,6 +16,11 @@ If to define gait cycle, we need laod whole video in one file.
 But now, the method is that, automaic split whole video into 1 splitted video, and then return the [frames, label].
 So I think need to change the dataloader to load the whole video.
 
+Here list some step for the process:
+1. convert video file to image file
+2. use pose estimation make the annotation
+3. write the annotation into .txt annotation file
+4. make dataset to load the static images and annotation files.
 A strategy is that, we first define the one gait cycle into a annotation file, then use different annotation to load the video clip into the dataset.
 Can referenc the flow repo:
 🔗 https://github.com/RaivoKoot/Video-Dataset-Loading-Pytorch/tree/main
