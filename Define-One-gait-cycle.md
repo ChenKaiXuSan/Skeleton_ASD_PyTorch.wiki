@@ -24,3 +24,8 @@ Here list some step for the process:
 A strategy is that, we first define the one gait cycle into a annotation file, then use different annotation to load the video clip into the dataset.
 Can referenc the flow repo:
 🔗 https://github.com/RaivoKoot/Video-Dataset-Loading-Pytorch/tree/main
+
+## Memo
+Until now, I direct extract 1s 8 frames from video format.
+But I think it's necessary to prepare a dataloader to load the static image, or some other.
+By this way, I can optimize the static image by myself. (not in video format).
