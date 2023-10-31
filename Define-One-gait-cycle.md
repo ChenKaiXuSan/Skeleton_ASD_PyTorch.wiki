@@ -35,9 +35,11 @@ Here list the step for video process:
 5. save the splitted frames, and prepare the dataset.
 6. feed into the dataloader.
 
-### Video 2 
+### Split Video first 
 I foud if to chagne the API of Pytorchvideo, it's a little difficult.
 So, maybe first prepare the gait cycle splitted video, is a good idea.
+
+For the first way, I decide to use this way to prepare the datset.
 
 ## Memo
 Until now, I direct extract 1s 8 frames from video format.
